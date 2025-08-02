@@ -1,0 +1,38 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  padding: 0;
+  margin: 0;
+  background-color: #f7f7f7;
+}
+
+.card-container {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 20px 30px;
+  background-color: white;
+ 
+    margin-top: 67px;
+    border-radius: 8px;
+    text-align: center;
+    
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+  
+}
+input{
+    margin-block: 16px;
+    width: 50%;
+    height: 36px;
+    border-radius: 6px;
+    border: 1px solid black;
+    padding: 0 16px
+}
+button{
+    padding: 8px 28px;
+    background-color: #007bff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
